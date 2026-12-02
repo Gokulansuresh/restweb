@@ -1,0 +1,75 @@
+body
+{
+    background-image: url("contact.avif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 0;
+}
+.id1
+{
+    background: rgb(8, 228, 92);
+    padding: 15px 5px;
+    width: 100%;
+    border: solid 10PX 3px rgb(208, 13, 13);
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+    margin: auto;
+    color: rgb(171, 133, 133);
+}
+.id1 
+{
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 30px;
+}
+.Contact
+{
+    text-align: center;
+    font-size: 80px;
+    color: rgb(43, 200, 218);
+    margin-bottom:30PX 30px;
+}
+.table
+{
+    margin-left: 50px;
+    text-align: right;
+    width: auto;
+    border: none;
+    background: transparent;
+}
+.table td
+{
+    padding: 5px;
+}
+.table h1
+{
+    font-size: 50px;
+    color: rgb(0, 8, 5);
+    margin: 30px;
+}
+.table h3
+{
+    font-size: 30px;
+    color: rgb(6, 246, 50);
+    margin: 30px;
+}
+.footer
+{
+    background: rgb(228, 8, 8);
+    color: black;
+    text-align: center;
+    border: 10 20px solid black;
+    padding: 10px;
+    border-top: 3px solid black;
+    font-weight: bold;
+    margin-top: 50px;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    position: fixed;
+}
