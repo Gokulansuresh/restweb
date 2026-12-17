@@ -32,119 +32,92 @@ Publish the website in Localhost.
 Home:
 
 <html>
-    <head>
-        <title>HAPPY HOUSE</title>
-        <link href="style.css" rel="stylesheet">
-    </head>
+<head>
+  <title>HAPPY HOME</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+      <a href="rest.html">HOME</a>
+      <a href="menu.html">MENU</a>
+      <a href="admin.html">ADMIN</a>
+      <a href="contact.html">CONTACT</a>
+  </header>
+  <div class="content">
+    
+    <h1>The taste of heavenly foods</h1>
+    <p>"traditional way for plating"</p>
+  </div>
+  
+    
+  
 
-    <body>
-        <nav class="id1">
+  <footer>
+    <p>&copy; GOKULAN.S.S -- (26018286)</p>
+  </footer>
 
-            <a href="rest.html">HOME</a>
-
-            
-            <a href="menu.html">MENU</a>
-
-            <a href="admin.html">ADMIN</a>
-
-            <a href="contact.html">CONTACT</a>
-        </nav>
-
-        <h1 class="homehead">VANAKKAM MAKKALE</h1>
-        <h1 class="quote">COME WITH HUNGRY,GO WITH HAPPY</h1>
-        <div class="spac">
-
-
-            <img src="paratto.jpg" class="img">
-            <img src="non veg.jpg" class="img">
-        </div>
-        <footer class="footer"> 
-            
-            &copy; Gokulan.S.S(26018286) 
-        </footer>
-    </body>
+</body>
 </html>
+
 
 home.css:
 
-body
-{
-    background-image: url("rst back ground.avif");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    margin: 0;
-    padding: 0;
-}
-
-.id1
-{
-    background:rgb(228, 8, 8);
-    padding: 15px 5px;
-    justify-content: space-evenly;
-    flex-direction: row;
-    margin: auto;
-    color: black;
-     width: 100%;
-    border: solid 3px black;
-    border-radius: 5px;
+header{
+    position: fixed;
     display: flex;
+    background-color: cyan;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px ;
 }
 
-.id1 a
-{
-    color: black;
+body{
+    background-color: rgb(22, 91, 195);
+
+}
+
+h1{
+    text-align: center;
+    color: white;
+    font-size: 500%;
+}
+header a{
+    flex: 1;
+    text-align: center;
     text-decoration: none;
-    font-weight: bold;
-    font-size: 20px;
+    color:black;
 }
 
-.homehead
-{
-    text-align: center;
-    font-size: 80px;
-    color: rgb(0, 51, 255);
-    margin-bottom: 10px;
-}
-
-.quote
-{
-    text-align: center;
-    font-size: 45px;
-    color: rgb(0, 255, 136);
-    margin-top: 0;
-}
-
-.spac
-{
+.content{
     display: flex;
-    justify-content: space-evenly;
-    gap: 30px;
-    margin: 40px;
-}
-
-.img
-{
-    width: 350px;
-    height: 250px;
-    border: 3px;
-    border-radius: 10px;
-}
-
-.footer
-{
-    background: rgb(8, 45, 228);
-    color: black;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
+    padding-top: 20px;
+    color: white;
+    font-size: 150%;
+}
+
+.photos{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.photos img{
+    width: 500px;
+    height: 250px;
+}
+
+footer{
+    position: fixed;
     bottom: 0;
     left: 0;
     width: 100%;
-    position: fixed;
-     border: 3px solid black;
-    padding: 10px;
-    border-top: 3px solid black;
-    font-weight: bold;
-    margin-top: 50px;
+    background-color: cyan;
+    text-align: center;
+    padding: 2px;
 }
 
 menu:
@@ -209,17 +182,11 @@ menu:
         </footer>
     </body>
 </html>
-
 css:
 
-body
-{
-    background-image: url("rst back ground.avif");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    margin: 0;
-    padding: 0;
+body{
+    background-color: rgb(124, 23, 65);
+
 }
 
 .id1
@@ -589,12 +556,12 @@ body
 
 ## OUTPUT:
 HOME:
-![alt text](image-2.png)
+![alt text](image-6.png)
 MENU:
-![alt text](image-3.png)
+![alt text](image-7.png)
 ADMIN:
-![alt text](image-4.png)
+![alt text](image-8.png)
 CONTACT:
-![alt text](image-5.png)
+![alt text](image-9.png)
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
